@@ -1,0 +1,5 @@
+- [x] Tambahkan link "Lupa Password?" pada form login di resources/views/auth/login.blade.php
+- [x] Buat view untuk form lupa password di resources/views/auth/passwords/email.blade.php
+- [x] Buat view untuk reset password di resources/views/auth/passwords/reset.blade.php
+- [x] Periksa dan pastikan routes untuk password reset ada di routes/web.php
+- [ ] Test fungsionalitas lupa password

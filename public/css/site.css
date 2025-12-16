@@ -1,0 +1,12 @@
+/* Global site styles used across admin pages */
+body { font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; }
+.btn-outline-dark { border-color: rgba(0,0,0,0.08); }
+.badge-gradient { background: linear-gradient(90deg,#ffb86b,#ff7a59); color:#222; font-weight:700; }
+
+/* Small helper for cards */
+.card.shadow-sm { box-shadow: 0 6px 18px rgba(99,102,241,0.06); }
+
+/* Utility spacing adjustments */
+.p-4 { padding: 1.25rem !important; }
+
+@media (prefers-reduced-motion: reduce){ * { transition: none !important; } }
